@@ -4,6 +4,10 @@ WordPress-Plugin für den Onlineshop [lastdraw.ch](https://lastdraw.ch) (WooComm
 
 > Testphase: Es werden keine echten Preise vergeben.
 
+| Täglicher Zug | Sammlung | Boss-Duell |
+|---|---|---|
+| ![Daily Draw](docs/daily-draw.jpg) | ![Sammlung](docs/sammlung.jpg) | ![Duell](docs/duell.jpg) |
+
 ## Funktionen
 
 **Daily Draw**
