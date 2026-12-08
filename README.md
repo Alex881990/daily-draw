@@ -55,3 +55,7 @@ lastdraw-daily-draw/
 ## Installation
 
 Ordner `lastdraw-daily-draw` nach `wp-content/plugins/` kopieren und im WordPress-Backend aktivieren. WooCommerce wird vorausgesetzt.
+
+## Entstehung
+
+Entwickelt im September 2026 für den Onlineshop lastdraw.ch: zuerst das tägliche Kartenziehen, danach das Boss-Duell und die Sichtbarkeitssteuerung für die Testphase. Bis zur Veröffentlichung auf GitHub im Dezember 2026 lief die Entwicklung ohne Versionsverwaltung, deshalb beginnt der Verlauf erst hier.
